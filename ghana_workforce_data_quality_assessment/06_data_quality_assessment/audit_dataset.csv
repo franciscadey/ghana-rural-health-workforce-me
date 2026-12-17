@@ -1,4 +1,0 @@
-district,population,district_report_doctors,facility_register_doctors,central_payroll_doctors,expected_facility_reports,reports_received,complete_reports,reports_on_time,district_report_nurses,facility_register_nurses,central_payroll_nurses
-District A,120000,11,10,12,15,14,12,10,70,68,72
-District B,85000,7,5,8,12,9,7,5,48,45,50
-District C,150000,14,13,15,20,20,18,19,85,85,88
